@@ -1,0 +1,35 @@
+<div class="container">
+  @for (grupo of grupos; track $index; let i = $index) {
+    <div class="Foto-container">
+      @for (image of grupo; track image.idFoto; let g = $index) {
+        <img
+          (click)="MostrarImagen(i, g, image)"
+          [src]="url_base + '/' + image.Url_CalidadBaja"
+          alt=""
+        >        
+      }
+    </div>
+    
+  }
+
+</div>
+
+  
+@if(imagenSeleccionada){
+  <div class="big-imagen-container" (click)="Ocultar()">
+    <div class="big-imagen-container-panel" (click)="$event.stopPropagation()">                  
+        <div class="big-imagen-container-panel-view">
+            <img [src]="imagenSeleccionada" alt="">
+        </div>
+        <div class="big-imagen-container-panel-controller">
+          <button (click)="ImagenAnterios()">Atras</button>
+          @for(image of grupoPequenio; track image.idFoto){
+            <img [src]="url_base + '/' + image.Url_CalidadBaja" alt="">
+          }
+          <button (click)="siguienteImagen()">Adelante</button>
+        </div>
+        
+    </div>
+  </div>
+
+}

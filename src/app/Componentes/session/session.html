@@ -1,0 +1,74 @@
+
+<div #container class="nav-container shadow-md">
+    <div class="nav">
+        <div class="flex justify-between">
+            <button #button (click)="Ocular_y_Mostrar_Nav()" class="btn-nav hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <h2> Galery</h2>
+        </div>
+
+        <ul>
+            <li (click)="Activar_Login()" >Iniciar Sesion</li>
+            <li (click)="Activar_Register()">Registrar</li>
+        </ul>
+    </div>
+    
+    @if(InterruptorFormulario){
+            <form #form_login action="" class="bg-amber-200 rounded-ee-sm shadow-md ">
+                <h3>Login</h3>
+                <label for="">Correo: </label>
+                <input type="text" placeholder="Ingresar correo">
+                <label for="">Contraseña:</label>
+                <input type="password" placeholder="Ingresar contraseña">
+
+                
+                <div class="btn-form-container">            
+                    <button type="button" (click)="Activar_Register()" class="bg-amber-200  border-2 border-amber-500  transition-all duration-300 ease-in-out 
+                    hover:-translate-y-1 hover:shadow-lg hover:bg-amber-600 hover:border-amber-600">Registrar</button>
+                    <button type="button" class="bg-amber-500 transition-all duration-300 ease-in-out 
+                    hover:-translate-y-1 hover:shadow-lg hover:bg-amber-600" >Iniciar Sesion</button>
+                </div>
+            </form>
+
+    }@else{
+            <form #form_Register action="" class="bg-amber-200 rounded-ee-sm shadow-md">
+                <h3>Register</h3>
+                <label for="">Nombres: </label>
+                <input type="text" placeholder="Ingresar nombres">
+                <label for="">Apellido Paterno</label>
+                <input type="text" placeholder="Ingresar apellido paterno">
+                <label for="">Apellido Materno</label>
+                <input type="text" placeholder="Ingresar apellido materno">
+                <label for="">Nombre de Usuario</label>
+                <input type="text" placeholder="Ingresar nombre de usuario">
+                <label for="">Correo</label>
+                <input type="text" placeholder="Ingresar Correo">
+                <label for="">contraseña</label>
+                <input type="password" placeholder="Ingresar Contraseña">
+                <label for="">Repetir contraseña</label>
+                <input type="password" placeholder="Repetir contraseña">
+                
+                <div class="btn-form-container">            
+                    <button type="button" class="bg-amber-500  border-2 border-amber-500  transition-all duration-300 ease-in-out 
+                    hover:-translate-y-1 hover:shadow-lg hover:bg-amber-600 hover:border-amber-600">Registrar</button>
+                    <button type="button" (click)="Activar_Login()" class="bg-amber-200 border-2 border-amber-500 transition-all duration-300 ease-in-out 
+                    hover:-translate-y-1 hover:shadow-lg hover:bg-amber-600" >Iniciar Sesion</button>
+                </div>
+
+            </form>
+    }
+
+</div>
+
+
+
+
+
+
+
+
+
+

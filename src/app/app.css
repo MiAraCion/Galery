@@ -1,0 +1,56 @@
+
+
+
+
+@media (min-width:320px){
+
+}
+
+@media (min-width:480px){
+
+}
+
+@media (min-width:576px){
+
+}
+
+@media (min-width:768px){
+
+}
+
+@media (min-width:992px){
+
+}
+
+@media (min-width:1200px){
+    .Layout{
+        margin: 0 auto;
+        width: 1200px;        
+        display: flex;
+        padding: 30px;
+
+    }
+    .login_and_navigation{
+        width: 330px;            
+    }
+    
+    
+}
+
+@media (min-width:1400px){
+    .Layout{
+        margin: 0 auto;
+        width: 1390px;        
+        display: flex;
+        padding: 30px;
+
+    }
+    .login_and_navigation{
+        width: 330px;        
+    }
+
+}
+
+@media (min-width:1600px){
+
+}
