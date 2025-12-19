@@ -8,7 +8,8 @@ import { inject, Injectable} from '@angular/core';
 export class PeticionesConfig {
   
   private http = inject(HttpClient);
-  public url_base: string = "http://192.168.100.6:3000";
+  //public url_base: string = "http://192.168.100.6:3000";
+  public url_base: string = "https://94086308e036.ngrok-free.app";
 
 
   EjectuarConsultaPost<T>(url_Relativa: string, body:any){    
